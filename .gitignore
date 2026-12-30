@@ -1,0 +1,46 @@
+
+# Flutter generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+coverage/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Android generated files
+android/.gradle/
+android/local.properties
+android/**/build/
+
+# PRIVATE SIGNING KEYS
+*.jks
+*.keystore
+key.properties
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.pem
+*.p12
+*.key
+
+# Firebase private credentials
+firebase_service_account*.json
+service-account*.json
+
+# Firebase configuration - review before publishing
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
+
+# Temporary files
+*.log
+.DS_Store
