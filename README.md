@@ -1,16 +1,61 @@
-# taqwa_tracker
 
-A new Flutter project.
+# Taqwa Tracker
+
+An Islamic productivity app designed to help users build consistent worship habits, track their Quran journey, and stay connected with their faith.
+
+## Features
+
+- Quran reading and progress tracking
+- Daily worship and habit tracking
+- Duas collection
+- Tasbeeh counter
+- Ramadan tracking
+- User authentication and profile management
+
+## Built With
+
+- Flutter
+- Dart
+- Firebase
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Prerequisites
 
-A few resources to get you started if this is your first Flutter project:
+- Flutter SDK
+- Dart SDK
+- Android Studio or VS Code
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Installation
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/ArhanMir07/taqwa-tracker.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd taqwa-tracker
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   flutter pub get
+   ```
+
+4. Run the app:
+
+   ```bash
+   flutter run
+   ```
+
+## Project Status
+
+Currently under development.
+
+## License
+
+This project is not yet licensed for reuse.
