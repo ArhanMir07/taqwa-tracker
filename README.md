@@ -12,6 +12,14 @@ An Islamic productivity app designed to help users build consistent worship habi
 - Ramadan tracking
 - User authentication and profile management
 
+
+## Download
+
+[![Get it on Google Play](https://img.shields.io/badge/Get%20it%20on-Google%20Play-green?logo=googleplay)](https://play.google.com/store/apps/details?id=com.taqwa.tracker)
+
+Download and install Taqwa Tracker from the Google Play Store.
+
+
 ## Built With
 
 - Flutter
